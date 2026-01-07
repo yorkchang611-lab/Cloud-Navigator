@@ -1,0 +1,7 @@
+{
+  "name": "Cloud Navigator - Pilot Academic Cloud",
+  "description": "领航学术云医生端应用，集实名认证、电子签约、课酬管理及税务授权于一体的合规管理平台。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

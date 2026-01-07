@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Navigator - 领航学术云</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                deep: '#003781', // 截图中的深蓝色
+                light: '#00a6ce', // 截图中的青蓝色
+                rose: '#e91e63', // 要求的玫红色
+                bg: '#ffffff'
+              }
+            },
+            borderRadius: {
+              '3xl': '2rem',
+              '4xl': '2.5rem'
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body { font-family: 'Noto Sans SC', sans-serif; -webkit-font-smoothing: antialiased; background-color: #003781; }
+        #root { min-height: 100vh; display: flex; flex-direction: column; }
+        .grid-card-shadow { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+<body class="text-slate-900">
+    <div id="root"></div>
+</body>
+</html>
